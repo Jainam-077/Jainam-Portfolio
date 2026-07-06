@@ -1,68 +1,47 @@
-# Jainam Prajapati — Portfolio
+# Jainam Prajapati — AI Developer Portfolio
 
-A dark, AI-themed portfolio built with **Next.js 14 (App Router)** and **Tailwind CSS**, populated with your resume data.
+A modern personal portfolio showcasing my experience, AI/ML projects, technical expertise, education, and certifications.
 
-## Getting started
+## Live Portfolio
 
-```bash
-npm install
-npm run dev
-```
+🌐 **Live Demo:** Add your Vercel URL here
 
-Open [http://localhost:3000](http://localhost:3000).
+## About Me
 
-## Project structure
+I'm Jainam Prajapati, an aspiring AI Developer focused on building practical applications with Generative AI, Large Language Models (LLMs), and AI Agents.
 
-```
-app/
-  layout.tsx       Root layout + metadata
-  page.tsx          Assembles all sections
-  globals.css       Theme tokens, fonts, background grid, animations
-components/
-  Navbar.tsx
-  Hero.tsx
-  About.tsx
-  Experience.tsx
-  Projects.tsx
-  Skills.tsx
-  Education.tsx
-  Certifications.tsx
-  Contact.tsx
-  Footer.tsx
-  SectionHeading.tsx
-lib/
-  data.ts           All resume content lives here — edit this file to update the site
-```
+I enjoy developing end-to-end AI solutions — from orchestrating agentic workflows and building scalable APIs to creating modern web interfaces.
 
-## Editing your content
+## Featured Projects
 
-Everything you'd want to change (name, bio, experience, projects, skills, education, certifications, contact info) lives in **`lib/data.ts`**. You don't need to touch any component file to update text.
+### AI-Powered Blog Writing Agent
+A multi-agent AI platform that orchestrates planning, research, outlining, and section-wise content generation through structured AI workflows.
 
-## Adding your resume PDF & socials
+**Tech Stack:** LangGraph, LangChain, Groq, FastAPI, PostgreSQL, Next.js
 
-1. Drop your resume PDF into the `public/` folder and name it `resume.pdf` — the "Download Resume" buttons already link to `/resume.pdf`.
-2. Update the GitHub/LinkedIn URLs (currently placeholders `https://github.com/` and `https://linkedin.com/`) in `components/Navbar.tsx`, `components/Hero.tsx`, and `components/Footer.tsx`.
+### AI-Based Solar Power Prediction
+A machine learning system designed to predict solar power generation using historical and environmental data.
 
-## Fonts
+**Tech Stack:** Python, Machine Learning, Pandas, NumPy
 
-This build uses a system-font fallback stack (defined in `app/globals.css`) instead of `next/font/google`, since the font couldn't be fetched in the sandboxed build environment used to generate this project. Once you deploy (e.g. to Vercel) or run this locally with normal internet access, you can restore Google Fonts for a closer match to the original design:
+### Intelligent Chat Application
+A real-time AI-powered chat application with modern frontend and backend integration.
 
-```tsx
-// app/layout.tsx
-import { Inter, JetBrains_Mono } from "next/font/google";
+**Tech Stack:** Next.js, TypeScript, FastAPI, PostgreSQL
 
-const inter = Inter({ subsets: ["latin"], variable: "--font-sans", display: "swap" });
-const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-mono", display: "swap", weight: ["400", "500"] });
+## Tech Stack
 
-// then add: className={`${inter.variable} ${mono.variable}`} to the <html> tag
-```
+**AI & ML:** Generative AI, LLMs, AI Agents, LangChain, LangGraph, Machine Learning
 
-This is optional — the site looks and works fine with the system fonts already in place.
+**Backend:** Python, FastAPI, REST APIs, PostgreSQL
 
-## Deploying
+**Frontend:** Next.js, React, TypeScript, Tailwind CSS
 
-The easiest option is [Vercel](https://vercel.com/new) — push this folder to a GitHub repo and import it, or run:
+**Tools:** Git, GitHub, Docker, n8n, Power BI
+
+## Getting Started
+
+Clone the repository:
 
 ```bash
-npx vercel
-```
+git clone https://github.com/Jainam-077/Jainam-Portfolio.git
